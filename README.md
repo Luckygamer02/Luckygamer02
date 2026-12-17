@@ -10,4 +10,4 @@ Joule Studio and SAP AI Core.
 
 **Certs:** GCP Associate Cloud Engineer · SAP Gen AI Developer · AWS AI Practitioner · AWS ML Engineer
 
-📎 [linkedin.com/in/marctschebull](https://www.linkedin.com/in/marctschebull)
+📎 [linkedin.com/in/marctschebull](https://www.linkedin.com/in/marc-tschebull)

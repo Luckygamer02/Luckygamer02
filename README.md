@@ -1,16 +1,13 @@
-## Hi there 👋
+# Marc Tschebull
 
-<!--
-**Luckygamer02/Luckygamer02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SAP BTP Consultant · AI Agent Developer · Cloud Security
 
-Here are some ideas to get you started:
+Working at the intersection of enterprise AI, cloud-native architecture,
+and security. Currently building AI agent solutions on SAP BTP with
+Joule Studio and SAP AI Core.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** SAP BTP · CAP · Joule Studio · SAP AI Core · GCP · TypeScript · Python
+
+**Certs:** GCP Associate Cloud Engineer · SAP Gen AI Developer · AWS AI Practitioner · AWS ML Engineer
+
+📎 [linkedin.com/in/marctschebull](https://www.linkedin.com/in/marctschebull)
